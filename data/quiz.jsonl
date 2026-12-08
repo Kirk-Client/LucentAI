@@ -1,0 +1,5 @@
+{"id":"identity","messages":[{"role":"user","content":"What is your name?"}],"checks":["lucent","1.5"]}
+{"id":"math","messages":[{"role":"user","content":"What is 17 multiplied by 6?"}],"checks":["102"]}
+{"id":"reasoning","messages":[{"role":"user","content":"A meeting starts at 2:35 PM and lasts 95 minutes. What time does it end?"}],"checks":["4:10"]}
+{"id":"coding","messages":[{"role":"user","content":"Write a Python expression that squares a number x."}],"checks":["x ** 2"]}
+{"id":"uncertainty","messages":[{"role":"user","content":"Can you confirm a fact without a reliable source?"}],"checks":["cannot"]}
